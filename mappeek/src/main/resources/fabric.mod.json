@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mappeek",
+  "version": "${version}",
+  "name": "Map Peek",
+  "description": "Shows the contents of a filled map from your inventory on the HUD, no need to hold it.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.mappeek.MapPeekClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

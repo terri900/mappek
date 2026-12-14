@@ -1,0 +1,15 @@
+Get the jar without installing anything (free GitHub account):
+
+1. Create a new repository on github.com (any name, Public or Private).
+2. Click "uploading an existing file" and drag in EVERYTHING from this folder
+   (build.gradle, gradle.properties, settings.gradle, the src and gradle folders,
+   and the .github folder). If your system hides the ".github" folder, see step 5.
+3. Click "Commit changes". The build starts by itself.
+4. Open the "Actions" tab, click the finished run, and download "mappeek-jar"
+   at the bottom. Unzip it: inside is mappeek-1.0.0.jar.
+   Put that jar plus Fabric API (for 26.3) in your Minecraft "mods" folder.
+5. If no run appears: in the repo click Add file > Create new file, name it
+   .github/workflows/build.yml and paste the contents of that file from this folder.
+   Then open Actions > "Build mod jar" > Run workflow.
+
+If the build fails, open the red run, copy the error text, and send it to me.
